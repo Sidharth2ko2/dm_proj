@@ -1,0 +1,18 @@
+# Large data files
+clean_chunks/
+data/
+*.parquet
+*.csv.gz
+december_preview.csv
+
+# Python environment
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
